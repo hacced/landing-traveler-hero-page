@@ -1,0 +1,128 @@
+*,
+::before,
+::after {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background-color: #0B1D26;
+    font-family: "Abhaya Libre", serif;
+    color: var(--white);
+}
+
+:root {
+    --white: white;
+    --orange: #FBD784;
+}
+
+h1 {
+    font-size: 88px;
+
+}
+
+h2 {
+    font-size: 64px;
+
+}
+
+p {
+    font-size: 18px;
+    line-height: 32px;
+}
+
+a {
+    font-size: 18px;
+    color: var(--white);
+
+    cursor: pointer;
+    text-decoration: none;
+}
+
+a.yellow {
+    color: var(--orange);
+}
+
+.container {
+    max-width: 1760px;
+    margin: 0 auto;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.header-nav {
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+}
+
+.header-nav-center-links {
+    gap: 35px;
+}
+
+.header-login-right {
+    gap: 10px;
+}
+
+.hero-title {
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+}
+
+.hero-links-left {
+    flex-direction: column;
+    align-items: center;    
+    gap: 25px;
+}
+
+.hero-links-left > a:first-child {
+    margin-bottom: 25px;
+    width: max-content;
+    white-space: nowrap;
+    transform: rotate(90deg);
+    transform-origin: center;
+}
+
+.progress {
+    align-items: center;
+    gap: 25px;
+}
+
+.progress-items {
+    flex-direction: column;
+    justify-content: space-between;
+    height: 400px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 24px;
+    font-weight: 600px;
+}
+
+.progress-items span {
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.progress-items span.active {
+    color: var(--white);
+}
+
+.progress-line {
+    width: 5px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.25);
+    position: relative;
+}
+
+.progress-filL {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0%;
+    background: var(--white);
+    transition: height 0.5s ease;
+}
+
